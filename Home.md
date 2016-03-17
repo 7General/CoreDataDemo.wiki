@@ -1,5 +1,5 @@
 
-![HZCoreMannger使用][(https://mmbiz.qlogo.cn/mmbiz/wFa30ADx7kLyVibJ5VJwMYX2j04h3mOlPfKw9NloHhlZRM51wTbEQmEUOLibVDicicpIwShx2FNLWobIiajz0ulsTLw/0?wx_fmt=jpeg)
+![HZCoreMannger使用](https://mmbiz.qlogo.cn/mmbiz/wFa30ADx7kLyVibJ5VJwMYX2j04h3mOlPfKw9NloHhlZRM51wTbEQmEUOLibVDicicpIwShx2FNLWobIiajz0ulsTLw/0?wx_fmt=jpeg)
 
 ### HZCoreMannger
 ### 使用一句话调用工具类，对数据进行操作
