@@ -7,12 +7,14 @@
 ## 1:类文件内容
 
 ```ruby
- 1：在使用之前需要对 HZCoreMannger.m文件作出修改，在下面的方法里 写你数据库的名称
-- (NSManagedObjectModel *)managedObjectModel;
-   修改位置：NSURL *modelURL = [[NSBundle mainBundle] URLForResource:@"IColud" withExtension:@"momd"];
- 2：在下面的方法里 要在这里填写创建缓存的数据库的名称
-- (NSPersistentStoreCoordinator *)persistentStoreCoordinator;
-   修改位置：NSURL *storeURL = [[self applicationDocumentsDirectory]URLByAppendingPathComponent:@"IColud.sqlite"];
+ 1：在使用之前需要对 HZCoreMannger.m文件作出修改，
+
+ 修改两个宏定义
+ // coredata 的数据库名称
+ #define COREDATANAME @"IColud"
+ // 创建DB的名称
+ #define DBNAME @"IColud.sqlite"
+
 ```
 
 ## 2：HZCoreMannger.h
